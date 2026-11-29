@@ -1,37 +1,9 @@
 {
  "user": "LucasFernandesBrazil",
- "total": 10427,
- "current_streak": 146,
- "longest_streak": 146,
+ "total": 10382,
+ "current_streak": 147,
+ "longest_streak": 147,
  "days": [
-  {
-   "date": "2025-11-23",
-   "count": 6
-  },
-  {
-   "date": "2025-11-24",
-   "count": 38
-  },
-  {
-   "date": "2025-11-25",
-   "count": 15
-  },
-  {
-   "date": "2025-11-26",
-   "count": 12
-  },
-  {
-   "date": "2025-11-27",
-   "count": 6
-  },
-  {
-   "date": "2025-11-28",
-   "count": 14
-  },
-  {
-   "date": "2025-11-29",
-   "count": 0
-  },
   {
    "date": "2025-11-30",
    "count": 10
@@ -1486,7 +1458,11 @@
   },
   {
    "date": "2026-11-28",
-   "count": 3
+   "count": 38
+  },
+  {
+   "date": "2026-11-29",
+   "count": 11
   }
  ]
 }
