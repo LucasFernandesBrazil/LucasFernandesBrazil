@@ -1,6 +1,6 @@
 {
  "user": "LucasFernandesBrazil",
- "total": 11141,
+ "total": 11147,
  "current_streak": 172,
  "longest_streak": 172,
  "days": [
@@ -1478,7 +1478,11 @@
   },
   {
    "date": "2026-12-24",
-   "count": 6
+   "count": 12
+  },
+  {
+   "date": "2026-12-25",
+   "count": 0
   }
  ]
 }
